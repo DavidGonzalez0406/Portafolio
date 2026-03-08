@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portada | Portafolio David</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <style>
+        /* Estilo del botón "Ir arriba" */
+        #btnArriba {
+            display: none; 
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            z-index: 9999;
+            border: none;
+            outline: none;
+            background-color: #E63946;
+            color: white;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 24px;
+            width: 60px;
+            height: 60px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+            transition: transform 0.3s, background-color 0.3s;
+        }
+        #btnArriba:hover {
+            transform: scale(1.1);
+            background-color: #ba2d39;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="pestañas">
+        <a href="/index.html" class="tab-link color-portada activo">Portada</a>
+        <a href="/src/unidad1.html" class="tab-link color-u1">Unidad 1</a>
+        <a href="/src/unidad2.html" class="tab-link color-u2">Unidad 2</a>
+        <a href="/src/referencias.html" class="tab-link color-ref">Referencias</a>
+    </nav>
+
+    <main class="area-trabajo" style="border-top-color: #E63946;">
+        
+        <div class="encabezado-portada">
+            <img src="/images/uaclogo.png" alt="Logo UAC" class="logo-izq">
+            <div class="textos-encabezado">
+                <h2>UNIVERSIDAD AUTÓNOMA DE CAMPECHE</h2>
+                <h3>FACULTAD DE INGENIERÍA</h3>
+                <h4>Ingeniería en Sistemas Computacionales</h4>
+            </div>
+            <img src="/images/ingenierialogo.png" alt="Logo Facultad" class="logo-der">
+        </div>
+
+        <div class="datos-portada">
+            <div class="dato-grupo"><span class="etiqueta">Alumno:</span><span class="valor">David Antonio Gonzalez Velazquez</span></div>
+            <div class="dato-grupo"><span class="etiqueta">Matricula:</span><span class="valor">64862</span></div>
+            <div class="dato-grupo"><span class="etiqueta">Proyecto:</span><span class="valor">Portafolio de Evidencias</span></div>
+            <div class="dato-grupo"><span class="etiqueta">Materia:</span><span class="valor">Recursos y Necesidades de México</span></div>
+            <div class="dato-grupo"><span class="etiqueta">Maestro:</span><span class="valor">Julio C Garcia Fajardo</span></div>
+            <div class="dato-grupo"><span class="etiqueta">Semestre y Grupo:</span><span class="valor">8to Semestre "A"</span></div>
+            <div class="dato-grupo"><span class="etiqueta">Fecha de entrega:</span><span class="valor">09/Marzo/2026</span></div>
+        </div>
+
+        <button id="btnArriba" title="Ir al inicio">↑</button>
+
+    </main>
+
+    <script src="/js/script.js"></script>
+
+</body>
+</html>

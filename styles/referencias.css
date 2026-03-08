@@ -1,0 +1,85 @@
+/* --- ESTILOS APARTADO REFERENCIAS --- */
+
+/* Título de sección con la barra lateral característica */
+.subtitulo-ref {
+    border-left: 8px solid #607D8B;
+    padding-left: 20px;
+    color: #455A64;
+    margin: 50px 0 30px 0;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+/* Caja contenedora blanca con diseño de tarjeta */
+.caja-bibliografia {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08); /* Sombra más profunda */
+}
+
+/* Estilo de lista APA */
+.lista-apa {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-apa li {
+    margin-bottom: 25px;
+    padding: 20px 25px;
+    border-left: 6px solid #607D8B;
+    background: #fdfdfd;
+    border-radius: 0 15px 15px 0;
+    line-height: 1.6;
+    transition: all 0.3s ease; /* Transición más suave */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+/* Efecto de interacción */
+.lista-apa li:hover {
+    transform: translateX(12px);
+    background: #f5f7f8;
+    box-shadow: 0 5px 15px rgba(96, 125, 139, 0.15);
+}
+
+/* Formato de texto interno */
+.autor { 
+    font-weight: bold; 
+    color: #263238; 
+    display: block; /* Para que el autor resalte arriba */
+    margin-bottom: 5px;
+}
+
+.titulo-libro { 
+    font-style: italic; 
+    color: #37474F; 
+}
+
+/* --- BOTÓN IR ARRIBA (CORREGIDO) --- */
+#btnArriba {
+    display: none; /* Controlado por script.js */
+    position: fixed;
+    bottom: 35px;
+    right: 35px;
+    background-color: #607D8B;
+    color: white;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    /* Estas líneas aseguran que la flecha esté centrada */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#btnArriba:hover {
+    background-color: #455A64;
+    transform: scale(1.1) translateY(-5px);
+}
